@@ -1,0 +1,12 @@
+[project]
+name = "cartographer"
+version = "0.1.0"
+description = "A ReAct-style Gemini agent that answers questions about any local code repository."
+requires-python = ">=3.10"
+dependencies = [
+    "google-genai>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+cartographer = "main:__main__"
